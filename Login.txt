@@ -1,0 +1,7 @@
+Sebagai Admin
+email: admin@gmail.com
+pass : 123456
+
+Sebagai Pengantin
+email: pengantin@gmail.com
+pass : 123456
